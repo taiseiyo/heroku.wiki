@@ -1,3 +1,3 @@
 Welcome to the heroku wiki!
 
-# This program is application plat-form.
+# This program is application Platform.
